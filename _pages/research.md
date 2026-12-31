@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /research/
-title: research
-description: what we work on in the lab and the projects that fund it
+title: Research
+description: What we work on in the lab and the projects that fund it
 nav: true
 nav_order: 1
 ---

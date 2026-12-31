@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /research-cards/
-title: research (cards)
-description: what we work on in the lab and the projects that fund it
+title: Research (cards)
+description: What we work on in the lab and the projects that fund it
 nav: false
 published: false # draft layout variant of /research/, kept out of the built site
 nav_order: 1
