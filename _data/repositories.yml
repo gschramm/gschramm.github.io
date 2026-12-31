@@ -4,7 +4,7 @@ github_users:
 repo_description_lines_max: 2
 
 github_repos:
-  - gschramm/parallelproj
+  - KUL-recon-lab/parallelproj
   - KUL-recon-lab/libparallelproj
   - gschramm/pyapetnet
   - gschramm/pymirc

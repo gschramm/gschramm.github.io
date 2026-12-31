@@ -93,7 +93,7 @@ nav_order: 1
         that are <strong>fast and fully differentiable</strong>. We develop efficient,
         <strong>GPU-accelerated and differentiable computational tools</strong> for PET —
         including our open-source
-        <a href="https://github.com/gschramm/parallelproj">parallelproj</a>
+        <a href="https://github.com/KUL-recon-lab/parallelproj">parallelproj</a>
         projectors — that plug directly into both <strong>classical iterative algorithms</strong>
         and <strong>modern learned reconstruction pipelines</strong>.
       </p>
