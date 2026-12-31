@@ -6,7 +6,7 @@ orcid_id: 0000-0002-2251-3195 # your ORCID ID
 scholar_userid: _txZ90cAAAAJ # your Google Scholar ID
 github_username: gschramm # your GitHub user name
 linkedin_username: georg-schramm-a372099b # your LinkedIn user name
-rss_icon: true # comment this line to hide the RSS icon
+# rss_icon: true # hidden: the site has no blog posts, so the feed is empty
 #email: you@example.com # your email address
 #inspirehep_id: 1010907 # Inspire HEP author ID
 #scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID

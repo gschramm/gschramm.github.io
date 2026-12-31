@@ -23,7 +23,7 @@ cv:
           - summa cum laude
       - institution: Technische Universität Dresden, Germany
         area: Physics
-        degree: MSC
+        degree: MSc
         start_date: 2005-09
         end_date: 2011-01
         highlights:
@@ -32,7 +32,7 @@ cv:
 
     Experience:
       - company: KU Leuven
-        position: Assistant Professor of Molecular Image Reconstruction and Analysis
+        position: Assistant Professor in Molecular Image Reconstruction and Analysis
         start_date: 2023-09
         end_date: present
         location: Leuven, Belgium
@@ -58,7 +58,7 @@ cv:
           - PostDoc in the lab of Prof. Johan Nuyts focussing on the development of novel methods for image reconstruction and analysis in PET (e.g. structure-guided PET reconstruction)
 
     Awards & Honors:
-      - bullet: 2026, CCP SyneRBI a honorary award for contributions to the community on open source software as well as education and training on AI aspects
+      - bullet: 2026, CCP SyneRBI honorary award for contributions to the community on open source software as well as education and training on AI aspects
       - bullet: 2026, [Winner of the 2nd PET reconstruction challenge (PETRIC2) by SyneRBI](https://github.com/SyneRBI/PETRIC2/wiki/Awards-and-results)
       - bullet: 2025, [Runner-up of the ultra low dose PET denoising challenge](https://udpet-challenge.github.io/)
       - bullet: 2024, [Winner of the PET reconstruction challenge (PETRIC) by SyneRBI](https://github.com/SyneRBI/PETRIC/wiki/Awards-and-results)
@@ -67,7 +67,7 @@ cv:
       - bullet: 2011, Ehrenfried Walter von Tschirnhaus Prize from TU Dresden
 
     Service to the scientific community:
-      - bullet: Associate Editor, *EJNM Physics* (2020–2026)
+      - bullet: Associate Editor, *EJNMMI Physics* (2020–2026)
       - bullet: Editorial Board member, *Physics in Medicine & Biology* (2026–present)
       - bullet: Topic Convenor, *IEEE Medical Imaging Conference (MIC)* (2026)
 

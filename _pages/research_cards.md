@@ -4,6 +4,7 @@ permalink: /research-cards/
 title: research (cards)
 description: what we work on in the lab and the projects that fund it
 nav: false
+published: false # draft layout variant of /research/, kept out of the built site
 nav_order: 1
 ---
 
@@ -83,7 +84,7 @@ nav_order: 1
         high-performance projectors behind them, for state-of-the-art image
         quality at clinically practical speed.
       </p>
-      <div class="links"><a href="https://github.com/gschramm/parallelproj">parallelproj →</a></div>
+      <div class="links"><a href="https://github.com/KUL-recon-lab/parallelproj">parallelproj →</a></div>
     </div>
   </div>
 
