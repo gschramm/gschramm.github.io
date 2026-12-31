@@ -27,14 +27,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an **Assistant Professor in Molecular Image Reconstruction and Analysis at KU Leuven, Belgium**, emphasizing improved diagnostic image quality through advanced modeling, cutting-edge reconstruction algorithms, and sustainable machine learning techniques.
+I am an Assistant Professor in Molecular Image Reconstruction and Analysis at KU Leuven, Belgium. My group develops the physics models, reconstruction algorithms and computational tools that turn raw PET and SPECT scanner data into accurate, quantitative images.
 
-Born in 1987 in Görlitz, Germany, I spent my childhood engrossed in football and playing saxophone and clarinet in the local music school's big band. In 2005, I moved to Dresden to study **physics at TU Dresden**, later completing an **Erasmus semester at the University of Sheffield** in 2009. I earned my Master's in physics in 2011, ranking among the **top five graduates in TU Dresden's School of Science**.
+Our research combines model-based image reconstruction, large-scale optimization and machine learning. Current topics include improved modeling of photon scatter and motion, joint estimation of activity and attenuation, and fast reconstruction algorithms. We put a strong emphasis on open, efficient and reproducible software, such as our open-source projector library [parallelproj](https://github.com/KUL-recon-lab/parallelproj).
 
-In 2015, I obtained a **PhD (Dr. rer. medic) in medical imaging** with the highest distinction **(summa cum laude) from TU Dresden / Helmholtz-Zentrum Dresden-Rossendorf**.
-Following seven years as a **Postdoc at KU Leuven**, Belgium, focusing on advanced image reconstruction techniques for molecular imaging, I spent a year as a **visiting instructor at Stanford University**, CA, working on sodium MR image reconstruction.
+I studied physics at TU Dresden, Germany, including an Erasmus semester at the University of Sheffield, and graduated in 2011 among the top five graduates of the School of Science. In 2015, I obtained a PhD in medical imaging (Dr. rer. medic., summa cum laude) from TU Dresden / Helmholtz-Zentrum Dresden-Rossendorf. After seven years as a postdoctoral researcher at KU Leuven and a year as a visiting instructor at Stanford University, working on sodium MR image reconstruction, I returned to KU Leuven as a faculty member in 2023.
 
-In my free time, I enjoy hiking, photography, cycling, as well as supporting the San Francisco 49ers.
+Outside of work, I enjoy hiking, photography, cycling, and supporting the San Francisco 49ers.
 
 <!-- capitalise the section headings ("news", "selected publications") that the theme's about layout adds below -->
 <style>
