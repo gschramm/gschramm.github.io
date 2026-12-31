@@ -16,6 +16,7 @@ nav_order: 3
 - Simon Noë
 - Amir Zaman Pour
 - Max Keppens
+- Louis Henrotte
 
 **Former Master students**
 
