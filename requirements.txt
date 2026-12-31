@@ -2,3 +2,4 @@ nbconvert
 pyyaml
 rendercv[full]
 scholarly
+bibtexparser<2 # scholarly imports the bibtexparser v1 API (bibtexparser.bibdatabase)
