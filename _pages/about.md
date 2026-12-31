@@ -27,11 +27,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an Assistant Professor in Molecular Image Reconstruction and Analysis at KU Leuven, Belgium. My group develops the physics models, reconstruction algorithms and computational tools that turn raw PET and SPECT scanner data into accurate, quantitative images.
+I am an **Assistant Professor in Molecular Image Reconstruction and Analysis at KU Leuven, Belgium**. My group develops the **physics models, reconstruction algorithms and computational tools** that turn raw PET and SPECT scanner data into accurate, quantitative images.
 
-Our research combines model-based image reconstruction, large-scale optimization and machine learning. Current topics include improved modeling of photon scatter and motion, joint estimation of activity and attenuation, and fast reconstruction algorithms. We put a strong emphasis on open, efficient and reproducible software, such as our open-source projector library [parallelproj](https://github.com/KUL-recon-lab/parallelproj).
+Our research combines **model-based image reconstruction, large-scale optimization and machine learning**. Current topics include improved modeling of photon scatter and motion, joint estimation of activity and attenuation, and fast reconstruction algorithms. We put a strong emphasis on **open, efficient and reproducible software**, such as our open-source projector library [parallelproj](https://github.com/KUL-recon-lab/parallelproj).
 
-I studied physics at TU Dresden, Germany, including an Erasmus semester at the University of Sheffield, and graduated in 2011 among the top five graduates of the School of Science. In 2015, I obtained a PhD in medical imaging (Dr. rer. medic., summa cum laude) from TU Dresden / Helmholtz-Zentrum Dresden-Rossendorf. After seven years as a postdoctoral researcher at KU Leuven and a year as a visiting instructor at Stanford University, working on sodium MR image reconstruction, I returned to KU Leuven as a faculty member in 2023.
+I studied **physics at TU Dresden**, Germany, including an Erasmus semester at the University of Sheffield, and graduated in 2011 among the top five graduates of the School of Science. In 2015, I obtained a **PhD in medical imaging (Dr. rer. medic., summa cum laude)** from TU Dresden / Helmholtz-Zentrum Dresden-Rossendorf. After seven years as a **postdoctoral researcher at KU Leuven** and a year as a **visiting instructor at Stanford University**, working on sodium MR image reconstruction, I returned to KU Leuven as a faculty member in 2023.
 
 Outside of work, I enjoy hiking, photography, cycling, and supporting the San Francisco 49ers.
 
