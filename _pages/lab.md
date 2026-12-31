@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /lab/
-title: lab
+title: Lab
 description: #
 nav: true
 nav_order: 3

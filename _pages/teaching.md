@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: courses I teach at KU Leuven
+title: Teaching
+description: Courses I teach at KU Leuven
 nav: true
 nav_order: 4
 ---

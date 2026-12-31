@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
-description: journal articles and conference papers in reverse chronological order
+title: Publications
+description: Journal articles and conference papers in reverse chronological order
 nav: true
 nav_order: 2
 ---

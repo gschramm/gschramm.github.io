@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 #subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Moto. Etc.
 
@@ -35,3 +35,11 @@ In 2015, I obtained a **PhD (Dr. rer. medic) in medical imaging** with the highe
 Following seven years as a **Postdoc at KU Leuven**, Belgium, focusing on advanced image reconstruction techniques for molecular imaging, I spent a year as a **visiting instructor at Stanford University**, CA, working on sodium MR image reconstruction.
 
 In my free time, I enjoy hiking, photography, cycling, as well as supporting the San Francisco 49ers.
+
+<!-- capitalise the section headings ("news", "selected publications") that the theme's about layout adds below -->
+<style>
+  h2 > a[href$="/news/"],
+  h2 > a[href$="/publications/"] {
+    text-transform: capitalize;
+  }
+</style>
