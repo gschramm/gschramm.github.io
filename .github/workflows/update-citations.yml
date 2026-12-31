@@ -1,10 +1,9 @@
 name: Update Google Scholar Citations
 
 on:
-  schedule:
-    - cron: "0 0 * * 1" # Monday
-    - cron: "0 0 * * 3" # Wednesday
-    - cron: "0 0 * * 5" # Friday
+  # Schedule removed: Google Scholar stalls requests from GitHub-hosted runners, so the
+  # scheduled runs only timed out. The site shows no Scholar citation counts either
+  # (no entry in _bibliography/papers.bib has a google_scholar_id). Run manually if needed.
   workflow_dispatch:
 
 jobs:
@@ -49,7 +48,7 @@ jobs:
           set +e
           echo "🚀 Running citation update script (single attempt)..."
           start_time=$(date)
-          timeout 90 python bin/update_scholar_citations.py
+          timeout 90 python -u bin/update_scholar_citations.py
           status=$?
           end_time=$(date)
           if [ $status -eq 0 ]; then
