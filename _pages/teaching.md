@@ -68,7 +68,7 @@ nav_order: 4
     <h3>Technology and techniques in nuclear medicine</h3>
     <span class="course-id">G0Z64a</span>
     <div class="roles">
-      <span><strong>Reader, Coordinator</strong> — 2024/25, 2025/26</span>
+      <span><strong>Lecturer, Coordinator</strong> — 2024/25, 2025/26, 2026/27</span>
       <span><strong>Teaching assistant</strong> — 2023/24</span>
     </div>
   </a>
@@ -77,7 +77,7 @@ nav_order: 4
     <h3>Ionizing radiation: imaging and medical aspects</h3>
     <span class="course-id">E01R5a</span>
     <div class="roles">
-      <span><strong>Reader, Coordinator</strong> — 2023/24, 2024/25, 2025/26</span>
+      <span><strong>Lecturer, Coordinator</strong> — 2023/24, 2024/25, 2025/26, 2026/27</span>
     </div>
   </a>
 
@@ -85,7 +85,7 @@ nav_order: 4
     <h3>Computational and numerical methods in medical physics</h3>
     <span class="course-id">G0Z57a</span>
     <div class="roles">
-      <span><strong>Teaching assistant</strong> — 2023/24, 2024/25, 2025/26</span>
+      <span><strong>Teaching assistant</strong> — 2023/24, 2024/25, 2025/26, 2026/27</span>
     </div>
   </a>
 
@@ -93,7 +93,7 @@ nav_order: 4
     <h3>Medical imaging and analysis</h3>
     <span class="course-id">H03H5a</span>
     <div class="roles">
-      <span><strong>Teaching assistant</strong> — 2024/25, 2025/26</span>
+      <span><strong>Teaching assistant</strong> — 2024/25, 2025/26, 2026/27</span>
     </div>
   </a>
 
