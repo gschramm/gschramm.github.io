@@ -120,5 +120,4 @@ nav_order: 1
 
 ## Funded projects
 
-- **Enhancing Precision and Accuracy of Positron Emission Tomography: Leveraging Variational Methods and Machine Learning for Advanced Static and Dynamic PET Image Reconstruction from Raw Data** — FWO Weave project ([G016626N](https://research.kuleuven.be/portal/en/project/3M260105)), lead PI, 2026–2028. Joint project with Prof. Martin Holler (University of Graz, Austria) and Prof. Reinhard Heckel (TU Munich, Germany).
-- **Computational Methods for Ultra-High Resolution Brain PET Imaging** — KU Leuven internal C2 project ([3M250523](https://research.kuleuven.be/portal/en/project/3M250523)), co-PI (promotor of the KU Leuven sub-project), 2025–2029. With Prof. Koen Van Laere and Prof. Michel Koole (KU Leuven).
+Our work is funded by an FWO Weave project and a KU Leuven C2 project. See the [projects page]({{ "/projects/" | relative_url }}) for details.
