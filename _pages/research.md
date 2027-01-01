@@ -16,7 +16,8 @@ nav_order: 1
   .themes {
     display: flex;
     flex-direction: column;
-    gap: 2.5rem;
+    gap: 2rem;
+    margin-top: 1rem;
   }
   .theme {
     display: flex;
@@ -25,7 +26,7 @@ nav_order: 1
     flex-wrap: wrap;
   }
   .theme > img {
-    width: 300px;
+    width: 200px;
     max-width: 100%;
     border-radius: 8px;
     border: 1px solid rgba(128, 128, 128, 0.2);
@@ -37,7 +38,7 @@ nav_order: 1
   }
   .theme > .body h3 {
     margin-top: 0;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.4rem;
   }
   .theme:nth-of-type(even) {
     flex-direction: row-reverse;

@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an **Assistant Professor in Molecular Image Reconstruction and Analysis at KU Leuven, Belgium**. My group develops the **physics models, reconstruction algorithms and computational tools** that turn raw PET and SPECT scanner data into accurate, quantitative images.
+I am an **Assistant Professor in Molecular Image Reconstruction and Analysis at [KU Leuven](https://www.kuleuven.be/wieiswie/en/person/00102742), Belgium**. My group develops the **physics models, reconstruction algorithms and computational tools** that turn raw PET and SPECT scanner data into accurate, quantitative images.
 
 Our research combines **model-based image reconstruction, large-scale optimization and machine learning**. Current topics include improved modeling of photon scatter and motion, joint estimation of activity and attenuation, and fast reconstruction algorithms. We put a strong emphasis on **open, efficient and reproducible software**, such as our open-source projector library [parallelproj](https://github.com/KUL-recon-lab/parallelproj).
 

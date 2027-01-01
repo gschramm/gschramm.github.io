@@ -7,18 +7,18 @@ nav: true
 nav_order: 3
 ---
 
-**Senior scientists**
+## Senior scientists
 
 - Dr. Ahmadreza Rezaei
 
-**PhD students**
+## PhD students
 
 - Simon Noë
 - Amir Zaman Pour
 - Max Keppens
 - Louis Henrotte
 
-**Former Master students**
+## Former Master students
 
 - Santiago Alvarado Orozco (2026)
 - Zeineb Ben Chaben (2025, co-supervision with Prof. Reinhard Heckel, TUM, Munich, Germany)

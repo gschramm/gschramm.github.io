@@ -216,3 +216,21 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+/*******************************************************************************
+ * LOCAL ADDITION (not in the gem default): smaller, semi-bold headings.
+ * The theme's section headings are 2rem / 1.75rem in a light weight, which is
+ * large next to the 1rem body text. Year labels on the publications page
+ * (h2.bibliography) keep the theme's style.
+ ******************************************************************************/
+.post article h2:not(.bibliography),
+.post .cv .card-title,
+.post h3.card-title {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.post article h3:not(.card-title) {
+  font-size: 1.2rem;
+  font-weight: 500;
+}

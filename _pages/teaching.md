@@ -30,7 +30,7 @@ nav_order: 4
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
   }
-  .course-card h3 {
+  .post article .course-card h3 {
     margin: 0.1rem 0 0.3rem;
     font-size: 1.05rem;
   }
