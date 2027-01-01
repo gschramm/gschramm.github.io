@@ -3,7 +3,7 @@ layout: cv
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 6
+nav_order: 7
 cv_format: rendercv # options: rendercv, jsonresume
 cv_pdf: /assets/rendercv/rendercv_output/Georg_Schramm_CV.pdf
 description: # CV Georg Schramm
